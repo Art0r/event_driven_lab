@@ -1,0 +1,17 @@
+{
+  "type": "record",
+  "name": "DefaultMessage",
+  "namespace": "com.company.events",
+  "fields": [
+    {
+      "name": "message",
+      "type": "string",
+      "doc": "Message Content"
+    },
+    {
+      "name": "id",
+      "type": "string",
+      "doc": "Id Message"
+    }
+  ]
+}
